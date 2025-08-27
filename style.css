@@ -1,0 +1,158 @@
+/* ===== Theme Colors ===== */
+body[data-theme="light"] {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+body[data-theme="dark"] {
+  background-color: #212529;
+  color: #f8f9fa;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ===== Theme Toggle Button ===== */
+.theme-toggle-btn {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.2);
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+/* ===== Get Started Button ===== */
+.get-started-btn {
+  border-radius: 25px;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.get-started-btn:hover {
+  background-color: #0a58ca;
+  transform: translateY(-2px);
+}
+
+/* ===== Login Page Styling ===== */
+/* ===== Login Page Styling with Background ===== */
+
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body[data-theme="dark"] .login-card {
+  background: rgba(44, 44, 44, 0.9);
+  color: #f8f9fa;
+}
+
+.login-card h2 {
+  font-weight: bold;
+  color: var(--bs-primary);
+}
+
+.login-card .form-label i {
+  margin-right: 6px;
+  color: var(--bs-primary);
+}
+
+.btn i {
+  margin-right: 6px;
+}
+
+.forgot-link {
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+/* Scheduler Table Styling */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.table thead {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #f8f9fc;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #ffffff;
+}
+
+.table tbody tr:hover {
+  background-color: #dbeafe;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+  padding: 15px;
+  font-size: 0.95rem;
+}
+
+/* Dark Theme Styling */
+[data-theme="dark"] .table thead {
+  background: linear-gradient(135deg, #1cc88a, #36b9cc);
+  color: #fff;
+}
+
+[data-theme="dark"] .table tbody tr:nth-child(odd) {
+  background-color: #1e293b;
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .table tbody tr:nth-child(even) {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .table tbody tr:hover {
+  background-color: #334155;
+}
